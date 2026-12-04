@@ -1,0 +1,1512 @@
+{
+  "courses": [
+    {
+      "course_code": "TX00EW84",
+      "name": "Software 1",
+      "credits": 15,
+      "category": "Orientation to Information Technology",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "After completing the course, the student understands the fundamentals of programming, version control, and basic web technologies. The student can solve simple computational problems using Python and work effectively in a team.",
+      "content": [
+        "Basics of Python programming",
+        "Variables, control structures, and functions",
+        "Version control with Git",
+        "Basics of HTML and CSS",
+        "Teamwork and study skills"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EW84-3015",
+          "name": "Software 1",
+          "teaching_language": "English",
+          "enrollment": "01.08.2026 08.00 - 25.08.2026 23.59",
+          "timing": "31.08.2026 - 18.10.2026"
+        },
+        {
+          "code": "TX00EW84-3016",
+          "name": "Software 1",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EW85",
+      "name": "Software 2",
+      "credits": 15,
+      "category": "Orientation to Information Technology",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "After completing the course, the student can design and implement small software applications using relational databases, REST APIs, and JavaScript. The student applies software project practices in a group.",
+      "content": [
+        "Object-oriented concepts in Python",
+        "Relational databases and SQL basics",
+        "JavaScript fundamentals and DOM",
+        "Building a full-stack mini project",
+        "Agile project basics"
+      ],
+      "prerequisites": "Software 1",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EW85-3014",
+          "name": "Software 2",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 15.01.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EW83",
+      "name": "Hardware 1",
+      "credits": 15,
+      "category": "Orientation to Information Technology",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "After completing the course, the student understands computer architecture, operating system basics, networking fundamentals, and engineering mathematics.",
+      "content": [
+        "Computer architecture and digital logic",
+        "Linux command line and system basics",
+        "TCP/IP networking fundamentals",
+        "Engineering mathematics and physics basics"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Lab equipment provided on campus.",
+      "realizations": [
+        {
+          "code": "TX00EW83-3012",
+          "name": "Hardware 1",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EW86",
+      "name": "Hardware 2",
+      "credits": 15,
+      "category": "Orientation to Information Technology",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "After completing the course, the student is able to apply their acquired knowledge to the measurement of physiological signals. The student understands the basics of electronics. The student can utilise cloud services for data collection. The student is introduced to mathematical and scientific concepts and tools that form the foundation of engineering education. They understand the relevance of these concepts to various fields of information and communication technology and are able to apply the acquired methods to practical problem-solving. The student is capable of working within a project group, taking into account the specific characteristics of communication situations. The student is able to utilise communication for the development of their professional expertise and can produce an English-language report on the project.",
+      "content": [
+        "Orientation to the professional field and studies",
+        "Developing an embedded application for measuring physiological signals",
+        "Basics of electronics",
+        "Basics of IoT systems",
+        "Functions and their differentials",
+        "Basics of magnetism",
+        "Project communication and documentation in English"
+      ],
+      "prerequisites": "Hardware 1",
+      "additional_info": "Hardware kits loaned from Metropolia lab.",
+      "realizations": [
+        {
+          "code": "TX00EW86-3018",
+          "name": "Hardware 2",
+          "teaching_language": "English",
+          "enrollment": "04.05.2026 08.00 - 07.10.2026 23.59",
+          "timing": "19.10.2026 - 13.12.2026"
+        },
+        {
+          "code": "TX00EW86-3017",
+          "name": "Hardware 2",
+          "teaching_language": "English",
+          "enrollment": "04.05.2026 08.00 - 07.10.2026 23.59",
+          "timing": "19.10.2026 - 13.12.2026"
+        },
+        {
+          "code": "TX00EW86-3021",
+          "name": "Hardware 2",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 17.01.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        },
+        {
+          "code": "TX00EW86-3020",
+          "name": "Hardware 2",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 17.01.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EY21",
+      "name": "Object-oriented Programming",
+      "credits": 10,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student understands object-oriented design principles, design patterns, unit testing, and can build maintainable modular software.",
+      "content": [
+        "Classes, inheritance, polymorphism, and interfaces",
+        "SOLID principles and common design patterns",
+        "Exception handling and file I/O",
+        "Unit testing and debugging"
+      ],
+      "prerequisites": "Orientation to Information and Communication Technology",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EY21-3011",
+          "name": "Object-oriented Programming",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        },
+        {
+          "code": "TX00EY21-3012",
+          "name": "Object-oriented Programming",
+          "teaching_language": "Finnish",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EY22",
+      "name": "Programming Project",
+      "credits": 5,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can plan, implement, test, and document an object-oriented software application as part of a development team.",
+      "content": [
+        "Software requirements and architecture design",
+        "Collaborative Git workflows",
+        "Automated testing and code reviews",
+        "Project presentation and documentation"
+      ],
+      "prerequisites": "Object-oriented Programming",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EY22-3010",
+          "name": "Programming Project",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EY23",
+      "name": "Web Development",
+      "credits": 10,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can build modern responsive frontends and RESTful backend services using JavaScript/TypeScript, React, and Node.js.",
+      "content": [
+        "Modern JavaScript and TypeScript",
+        "Component-based UI with React",
+        "REST APIs and backend development",
+        "Authentication and database integration"
+      ],
+      "prerequisites": "Orientation to Information and Communication Technology",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EY23-3015",
+          "name": "Web Development",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        },
+        {
+          "code": "TX00EY23-3016",
+          "name": "Web Development",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EY24",
+      "name": "Web Project",
+      "credits": 5,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student is able to define, design, implement and test secure full stack web applications.",
+      "content": [
+        "Implementing a full stack web application",
+        "Cloud platforms",
+        "Security of web-applications",
+        "Testing of web-applications",
+        "Distributed version control system"
+      ],
+      "prerequisites": "Orientation to Information and Communication Technology",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EY24-3014",
+          "name": "Web Project",
+          "teaching_language": "Finnish",
+          "enrollment": "01.01.2026 00.00 - 01.01.2026 23.59",
+          "timing": "19.10.2026 - 13.12.2026"
+        },
+        {
+          "code": "TX00EY24-3017",
+          "name": "Web Project",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        },
+        {
+          "code": "TX00EY24-3020",
+          "name": "Web Project",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        },
+        {
+          "code": "TX00EY24-3018",
+          "name": "Web Project",
+          "teaching_language": "Finnish",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        },
+        {
+          "code": "TX00EY24-3019",
+          "name": "Web Project",
+          "teaching_language": "Finnish",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EZ10",
+      "name": "Embedded C Programming",
+      "credits": 10,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can write efficient, hardware-close C code for microcontrollers including memory management, pointers, and peripheral registers.",
+      "content": [
+        "C syntax, pointers, structs, and bitwise operations",
+        "Interrupts, timers, and ADC/PWM peripherals",
+        "Debugging embedded targets"
+      ],
+      "prerequisites": "Hardware 1, Hardware 2",
+      "additional_info": "Development boards provided during lab sessions.",
+      "realizations": [
+        {
+          "code": "TX00EZ10-3005",
+          "name": "Embedded C Programming",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EZ11",
+      "name": "Microcontrollers & Sensors Project",
+      "credits": 5,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can interface analog and digital sensors with a microcontroller and build a reliable prototype.",
+      "content": [
+        "I2C, SPI, and UART communication",
+        "Sensor calibration and filtering",
+        "Embedded project documentation"
+      ],
+      "prerequisites": "Embedded C Programming",
+      "additional_info": "Lab attendance required.",
+      "realizations": [
+        {
+          "code": "TX00EZ11-3004",
+          "name": "Microcontrollers & Sensors Project",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EZ12",
+      "name": "Digital Electronics & Interfaces",
+      "credits": 10,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student understands digital circuit design, power electronics basics, and hardware-software interfacing.",
+      "content": [
+        "Combinational and sequential logic",
+        "Schematic capture and oscilloscopes",
+        "Signal integrity and power supply design"
+      ],
+      "prerequisites": "Hardware 2",
+      "additional_info": "Campus lab course.",
+      "realizations": [
+        {
+          "code": "TX00EZ12-3003",
+          "name": "Digital Electronics & Interfaces",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EZ13",
+      "name": "IoT Communication Project",
+      "credits": 5,
+      "category": "Fundamental Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can connect embedded devices to cloud services using Wi-Fi, MQTT, and HTTP.",
+      "content": [
+        "MQTT broker setup and telemetry",
+        "JSON payload formatting and NTP sync",
+        "Cloud dashboard visualization"
+      ],
+      "prerequisites": "Embedded C Programming",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EZ13-3002",
+          "name": "IoT Communication Project",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML01",
+      "name": "Mathematics for Machine Learning",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student masters linear algebra, multivariable calculus, probability, and statistics needed for machine learning algorithms.",
+      "content": [
+        "Vectors, matrices, and eigenvalues",
+        "Gradients, optimization, and backpropagation math",
+        "Probability distributions and Bayesian inference"
+      ],
+      "prerequisites": "Orientation to Information and Communication Technology",
+      "additional_info": "Python and NumPy used in exercises.",
+      "realizations": [
+        {
+          "code": "TX00ML01-3001",
+          "name": "Mathematics for Machine Learning",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML02",
+      "name": "Supervised & Unsupervised Learning",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can build, evaluate, and tune classical machine learning models using scikit-learn.",
+      "content": [
+        "Regression, classification, and decision trees",
+        "Clustering and dimensionality reduction",
+        "Cross-validation, bias-variance tradeoff, and metrics"
+      ],
+      "prerequisites": "Mathematics for Machine Learning",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00ML02-3001",
+          "name": "Supervised & Unsupervised Learning",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        },
+        {
+          "code": "TX00ML02-3002",
+          "name": "Supervised & Unsupervised Learning",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML03",
+      "name": "Deep Learning & Neural Networks",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can design, train, and debug deep neural networks using PyTorch.",
+      "content": [
+        "Feedforward networks, CNNs, and RNNs",
+        "Regularization, transfer learning, and GPU training",
+        "PyTorch implementation projects"
+      ],
+      "prerequisites": "Supervised & Unsupervised Learning",
+      "additional_info": "Cloud GPU credits provided.",
+      "realizations": [
+        {
+          "code": "TX00ML03-3001",
+          "name": "Deep Learning & Neural Networks",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML04",
+      "name": "Natural Language Processing & LLMs",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can build NLP pipelines, retrieval-augmented generation (RAG) systems, and LLM-powered applications.",
+      "content": [
+        "Tokenization, embeddings, and Transformer architecture",
+        "Prompt engineering and tool calling",
+        "Vector databases and RAG pipelines",
+        "Evaluation of LLM outputs"
+      ],
+      "prerequisites": "Deep Learning & Neural Networks",
+      "additional_info": "API keys provided for course exercises.",
+      "realizations": [
+        {
+          "code": "TX00ML04-3001",
+          "name": "Natural Language Processing & LLMs",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML05",
+      "name": "MLOps & Model Deployment",
+      "credits": 5,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can package, deploy, monitor, and version machine learning models in production environments.",
+      "content": [
+        "Containerizing ML APIs with Docker and Flask/FastAPI",
+        "Experiment tracking and model registries",
+        "CI/CD for ML and drift monitoring"
+      ],
+      "prerequisites": "Supervised & Unsupervised Learning",
+      "additional_info": "Linux environment recommended.",
+      "realizations": [
+        {
+          "code": "TX00ML05-3001",
+          "name": "MLOps & Model Deployment",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00ML06",
+      "name": "Applied Machine Learning Project",
+      "credits": 15,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student delivers an end-to-end machine learning solution for a real-world partner or R&D problem.",
+      "content": [
+        "Problem scoping and dataset preparation",
+        "Model training, evaluation, and deployment",
+        "Final technical report and live demo"
+      ],
+      "prerequisites": "Deep Learning & Neural Networks",
+      "additional_info": "Team project with industry or Metropolia R&D.",
+      "realizations": [
+        {
+          "code": "TX00ML06-3001",
+          "name": "Applied Machine Learning Project",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 12.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB01",
+      "name": "Android Application Development (Kotlin)",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can build native Android apps using Kotlin, Jetpack Compose, and modern MVVM architecture.",
+      "content": [
+        "Kotlin language",
+        "Jetpack Compose UI",
+        "Room database and Retrofit",
+        "Android lifecycle"
+      ],
+      "prerequisites": "Object-oriented Programming",
+      "additional_info": "Android Studio required.",
+      "realizations": [
+        {
+          "code": "TX00MB01-3001",
+          "name": "Android Application Development (Kotlin)",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB02",
+      "name": "iOS Application Development (Swift)",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can develop native iOS applications using Swift and SwiftUI.",
+      "content": [
+        "Swift fundamentals",
+        "SwiftUI layouts",
+        "CoreData and networking",
+        "App Store guidelines"
+      ],
+      "prerequisites": "Object-oriented Programming",
+      "additional_info": "Mac lab available on campus.",
+      "realizations": [
+        {
+          "code": "TX00MB02-3001",
+          "name": "iOS Application Development (Swift)",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB03",
+      "name": "Cross-Platform Mobile Development (React Native / Flutter)",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can build cross-platform mobile apps targeting both Android and iOS from a single codebase.",
+      "content": [
+        "React Native / Flutter architecture",
+        "State management",
+        "Native device APIs",
+        "Deployment"
+      ],
+      "prerequisites": "Web Development",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00MB03-3001",
+          "name": "Cross-Platform Mobile Development (React Native / Flutter)",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB04",
+      "name": "Mobile UI/UX & Accessibility",
+      "credits": 5,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can design accessible, user-centered mobile interfaces and interactive prototypes.",
+      "content": [
+        "Mobile design systems",
+        "Figma prototyping",
+        "WCAG accessibility",
+        "Usability testing"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Online & campus workshops.",
+      "realizations": [
+        {
+          "code": "TX00MB04-3001",
+          "name": "Mobile UI/UX & Accessibility",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB05",
+      "name": "Mobile Backend & Cloud APIs",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can design scalable cloud backends, push notifications, and offline-first sync for mobile apps.",
+      "content": [
+        "REST & GraphQL APIs",
+        "OAuth2/JWT authentication",
+        "Cloud databases and serverless functions"
+      ],
+      "prerequisites": "Web Development",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00MB05-3001",
+          "name": "Mobile Backend & Cloud APIs",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 17.10.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00MB06",
+      "name": "Mobile Development Capstone Project",
+      "credits": 15,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student builds and publishes a complete mobile application in a multidisciplinary team.",
+      "content": [
+        "Agile sprints",
+        "End-to-end mobile + backend delivery",
+        "Testing and release"
+      ],
+      "prerequisites": "Android or iOS or Cross-Platform Mobile Development",
+      "additional_info": "Team project.",
+      "realizations": [
+        {
+          "code": "TX00MB06-3001",
+          "name": "Mobile Development Capstone Project",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 12.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO01",
+      "name": "Real-Time Operating Systems (RTOS)",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can architect concurrent embedded firmware using FreeRTOS tasks, queues, semaphores, and deterministic scheduling.",
+      "content": [
+        "FreeRTOS architecture",
+        "Inter-task communication",
+        "Priority inversion and deadlocks",
+        "Real-time debugging"
+      ],
+      "prerequisites": "Embedded C Programming",
+      "additional_info": "Campus lab course.",
+      "realizations": [
+        {
+          "code": "TX00IO01-3001",
+          "name": "Real-Time Operating Systems (RTOS)",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO02",
+      "name": "Embedded Linux Systems",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can build custom Embedded Linux images, configure device trees, and write user-space hardware drivers.",
+      "content": [
+        "Yocto / Buildroot",
+        "Linux kernel and device trees",
+        "Cross-compilation and systemd services"
+      ],
+      "prerequisites": "Hardware 1, Embedded C Programming",
+      "additional_info": "Linux host machine recommended.",
+      "realizations": [
+        {
+          "code": "TX00IO02-3001",
+          "name": "Embedded Linux Systems",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO03",
+      "name": "Wireless Sensor Networks & MQTT",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can design low-power wireless sensor networks and reliable MQTT messaging architectures.",
+      "content": [
+        "BLE, Zigbee, Wi-Fi, and LoRa",
+        "MQTT QoS and TLS security",
+        "Gateway architectures"
+      ],
+      "prerequisites": "IoT Communication Project",
+      "additional_info": "Lab hardware provided.",
+      "realizations": [
+        {
+          "code": "TX00IO03-3001",
+          "name": "Wireless Sensor Networks & MQTT",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO04",
+      "name": "Edge Computing & Signal Processing",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can implement digital filtering, FFT, and TinyML inference directly on edge devices.",
+      "content": [
+        "Sampling theory and digital filters",
+        "Peak detection and feature extraction",
+        "TinyML on microcontrollers"
+      ],
+      "prerequisites": "Hardware 2, Embedded C Programming",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00IO04-3001",
+          "name": "Edge Computing & Signal Processing",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO05",
+      "name": "Hardware Security & PCB Prototyping",
+      "credits": 5,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can design a 2-layer PCB in KiCad and apply secure boot and encrypted communication to IoT devices.",
+      "content": [
+        "KiCad schematic and PCB layout",
+        "Soldering and testing",
+        "Secure boot and TLS on MCU"
+      ],
+      "prerequisites": "Digital Electronics & Interfaces",
+      "additional_info": "Lab attendance required.",
+      "realizations": [
+        {
+          "code": "TX00IO05-3001",
+          "name": "Hardware Security & PCB Prototyping",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 17.10.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IO06",
+      "name": "Smart IoT Capstone Project",
+      "credits": 15,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student designs, builds, and demonstrates a complete connected IoT product from sensor to cloud.",
+      "content": [
+        "Hardware + firmware integration",
+        "Cloud telemetry and dashboard",
+        "Final demo and report"
+      ],
+      "prerequisites": "Real-Time Operating Systems (RTOS)",
+      "additional_info": "Team project.",
+      "realizations": [
+        {
+          "code": "TX00IO06-3001",
+          "name": "Smart IoT Capstone Project",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 12.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT01",
+      "name": "Algorithms and Data Structures",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student understands algorithmic complexity and can implement core data structures and graph/search algorithms.",
+      "content": [
+        "Big-O analysis",
+        "Trees, heaps, hash tables, graphs",
+        "Sorting and dynamic programming"
+      ],
+      "prerequisites": "Object-oriented Programming",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00IT01-3001",
+          "name": "Algorithms and Data Structures",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT02",
+      "name": "Cloud Services and DevOps",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can deploy containerized applications to cloud infrastructure using CI/CD pipelines.",
+      "content": [
+        "Docker and Kubernetes basics",
+        "AWS/Azure core services",
+        "Infrastructure as Code and GitHub Actions"
+      ],
+      "prerequisites": "Web Development",
+      "additional_info": "Cloud student credits provided.",
+      "realizations": [
+        {
+          "code": "TX00IT02-3001",
+          "name": "Cloud Services and DevOps",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT03",
+      "name": "Cybersecurity Essentials",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can identify common security vulnerabilities and apply secure coding and network defense practices.",
+      "content": [
+        "OWASP Top 10",
+        "Cryptography basics",
+        "Network security and penetration testing labs"
+      ],
+      "prerequisites": "Hardware 1, Web Development",
+      "additional_info": "Virtual lab environment provided.",
+      "realizations": [
+        {
+          "code": "TX00IT03-3001",
+          "name": "Cybersecurity Essentials",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT04",
+      "name": "Mobile & Web Architectures",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can design scalable client-server architectures for modern web and mobile systems.",
+      "content": [
+        "Microservices vs monoliths",
+        "API gateways",
+        "Caching and message queues"
+      ],
+      "prerequisites": "Web Development",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00IT04-3001",
+          "name": "Mobile & Web Architectures",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT05",
+      "name": "Applied AI & Data Analytics",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can analyze datasets and integrate practical AI/LLM APIs into software products.",
+      "content": [
+        "Pandas and data visualization",
+        "Intro to machine learning",
+        "LLM API integration"
+      ],
+      "prerequisites": "Software 2",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00IT05-3001",
+          "name": "Applied AI & Data Analytics",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IT06",
+      "name": "IT Capstone Project",
+      "credits": 10,
+      "category": "Advanced Professional Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student delivers a comprehensive IT software/system project from specification to deployment.",
+      "content": [
+        "Project management",
+        "System implementation",
+        "Testing and final demo"
+      ],
+      "prerequisites": "120 ECTS completed",
+      "additional_info": "Team project.",
+      "realizations": [
+        {
+          "code": "TX00IT06-3001",
+          "name": "IT Capstone Project",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 12.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL01",
+      "name": "Linux System Administration",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can administer Linux servers, automate tasks with Bash, and manage services securely.",
+      "content": [
+        "Shell scripting",
+        "Systemd, networking, and firewalls",
+        "SSH and server hardening"
+      ],
+      "prerequisites": "Hardware 1",
+      "additional_info": "Online/hybrid course.",
+      "realizations": [
+        {
+          "code": "TX00EL01-3001",
+          "name": "Linux System Administration",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL02",
+      "name": "Database Design & SQL",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can model complex relational schemas, optimize SQL queries, and use NoSQL databases.",
+      "content": [
+        "Normalization and ER modeling",
+        "PostgreSQL indexing and transactions",
+        "NoSQL fundamentals"
+      ],
+      "prerequisites": "Software 2",
+      "additional_info": "Online course.",
+      "realizations": [
+        {
+          "code": "TX00EL02-3001",
+          "name": "Database Design & SQL",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL03",
+      "name": "Agile Software Development",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology"
+      ],
+      "objectives": "Student can apply Scrum, Kanban, and continuous delivery practices in software teams.",
+      "content": [
+        "Scrum roles and ceremonies",
+        "User stories and estimation",
+        "CI/CD workflows"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Hybrid course.",
+      "realizations": [
+        {
+          "code": "TX00EL03-3001",
+          "name": "Agile Software Development",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL04",
+      "name": "Data Engineering & Pipelines",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can build automated ETL pipelines, data warehouses, and streaming ingestion workflows.",
+      "content": [
+        "Python ETL and Airflow",
+        "SQL analytics and Parquet",
+        "Data quality testing"
+      ],
+      "prerequisites": "Software 2",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EL04-3001",
+          "name": "Data Engineering & Pipelines",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL05",
+      "name": "Computer Vision Applications",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can implement image classification, object detection, and segmentation models.",
+      "content": [
+        "OpenCV fundamentals",
+        "CNN architectures and YOLO",
+        "Real-time video inference"
+      ],
+      "prerequisites": "Deep Learning & Neural Networks",
+      "additional_info": "Cloud GPU provided.",
+      "realizations": [
+        {
+          "code": "TX00EL05-3001",
+          "name": "Computer Vision Applications",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL06",
+      "name": "AI Ethics & Responsible AI",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student understands bias, fairness, explainability, privacy, and the EU AI Act.",
+      "content": [
+        "Bias auditing",
+        "Explainable AI (SHAP/LIME)",
+        "EU AI Act and GDPR compliance"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Online seminar course.",
+      "realizations": [
+        {
+          "code": "TX00EL06-3001",
+          "name": "AI Ethics & Responsible AI",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL07",
+      "name": "Mobile Security & Testing",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can secure mobile apps against OWASP Mobile Top 10 and write automated UI tests.",
+      "content": [
+        "Secure storage and certificate pinning",
+        "Automated UI testing",
+        "Penetration testing basics"
+      ],
+      "prerequisites": "Android or iOS Development",
+      "additional_info": "Online/hybrid.",
+      "realizations": [
+        {
+          "code": "TX00EL07-3001",
+          "name": "Mobile Security & Testing",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL08",
+      "name": "GraphQL & Modern Web APIs",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can design and consume GraphQL and WebSocket APIs for real-time apps.",
+      "content": [
+        "GraphQL schemas and resolvers",
+        "Subscriptions and WebSockets",
+        "API performance"
+      ],
+      "prerequisites": "Web Development",
+      "additional_info": "Online course.",
+      "realizations": [
+        {
+          "code": "TX00EL08-3001",
+          "name": "GraphQL & Modern Web APIs",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL09",
+      "name": "CI/CD for Mobile Apps",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Software Engineering: Mobile Development"
+      ],
+      "objectives": "Student can automate builds, signing, testing, and store releases for mobile apps.",
+      "content": [
+        "Fastlane and GitHub Actions",
+        "Beta distribution",
+        "Crash reporting and analytics"
+      ],
+      "prerequisites": "Cross-Platform Mobile Development",
+      "additional_info": "Online course.",
+      "realizations": [
+        {
+          "code": "TX00EL09-3001",
+          "name": "CI/CD for Mobile Apps",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 17.10.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL10",
+      "name": "Low-Power BLE & LoRaWAN Systems",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can design battery-powered IoT nodes using BLE and LoRaWAN.",
+      "content": [
+        "Power profiling and sleep modes",
+        "BLE GATT profiles",
+        "LoRaWAN gateways"
+      ],
+      "prerequisites": "Wireless Sensor Networks & MQTT",
+      "additional_info": "Campus lab.",
+      "realizations": [
+        {
+          "code": "TX00EL10-3001",
+          "name": "Low-Power BLE & LoRaWAN Systems",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL11",
+      "name": "IoT Cloud Platforms & Telemetry",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can ingest, store, and visualize high-frequency IoT telemetry in the cloud.",
+      "content": [
+        "Time-series databases (InfluxDB)",
+        "Grafana dashboards",
+        "AWS IoT Core / Azure IoT Hub"
+      ],
+      "prerequisites": "IoT Communication Project",
+      "additional_info": "Online/hybrid.",
+      "realizations": [
+        {
+          "code": "TX00EL11-3001",
+          "name": "IoT Cloud Platforms & Telemetry",
+          "teaching_language": "English",
+          "enrollment": "01.02.2027 08.00 - 10.03.2027 23.59",
+          "timing": "22.03.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00EL12",
+      "name": "Embedded Rust Programming",
+      "credits": 10,
+      "category": "Elective Studies",
+      "specializations": [
+        "Smart IoT Systems: Embedded IoT Devices"
+      ],
+      "objectives": "Student can write memory-safe embedded firmware using Rust and embedded-hal.",
+      "content": [
+        "Rust ownership and no_std",
+        "Embedded-hal drivers",
+        "Async embedded Rust (Embassy)"
+      ],
+      "prerequisites": "Embedded C Programming",
+      "additional_info": "Students should have own laptop computers.",
+      "realizations": [
+        {
+          "code": "TX00EL12-3001",
+          "name": "Embedded Rust Programming",
+          "teaching_language": "English",
+          "enrollment": "01.04.2027 08.00 - 15.05.2027 23.59",
+          "timing": "30.08.2027 - 17.10.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IN01",
+      "name": "Multidisciplinary Innovation Project",
+      "credits": 10,
+      "category": "Innovation Project & General Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student collaborates in a multidisciplinary team to solve a real-world challenge for an external partner.",
+      "content": [
+        "Design thinking and ideation",
+        "Prototyping and validation",
+        "Pitching and project reporting"
+      ],
+      "prerequisites": "60 ECTS completed",
+      "additional_info": "Metropolia MINNO project.",
+      "realizations": [
+        {
+          "code": "TX00IN01-3010",
+          "name": "Multidisciplinary Innovation Project",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 16.05.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00IN02",
+      "name": "Technical Communication & Working Life Skills",
+      "credits": 5,
+      "category": "Innovation Project & General Studies",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student can write clear technical documentation, give professional presentations, and prepare job applications.",
+      "content": [
+        "Technical writing",
+        "Presentation skills",
+        "CV, portfolio, and interview preparation"
+      ],
+      "prerequisites": "None",
+      "additional_info": "Online/hybrid.",
+      "realizations": [
+        {
+          "code": "TX00IN02-3005",
+          "name": "Technical Communication & Working Life Skills",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 10.01.2027 23.59",
+          "timing": "18.01.2027 - 21.03.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00WP01",
+      "name": "Work Placement 1",
+      "credits": 15,
+      "category": "Work Placement",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student applies IT skills in a real workplace environment and reflects on professional growth.",
+      "content": [
+        "10 weeks of full-time IT work",
+        "Placement agreement and reflection report"
+      ],
+      "prerequisites": "60 ECTS completed",
+      "additional_info": "Flexible timing year-round.",
+      "realizations": [
+        {
+          "code": "TX00WP01-3001",
+          "name": "Work Placement 1",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 31.12.2027 23.59",
+          "timing": "01.01.2027 - 31.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00WP02",
+      "name": "Work Placement 2",
+      "credits": 15,
+      "category": "Work Placement",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student takes on more independent engineering responsibilities in a workplace setting.",
+      "content": [
+        "10 weeks of full-time IT work",
+        "Advanced professional reflection report"
+      ],
+      "prerequisites": "Work Placement 1",
+      "additional_info": "Flexible timing year-round.",
+      "realizations": [
+        {
+          "code": "TX00WP02-3001",
+          "name": "Work Placement 2",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 31.12.2027 23.59",
+          "timing": "01.01.2027 - 31.12.2027"
+        }
+      ]
+    },
+    {
+      "course_code": "TX00TH01",
+      "name": "Bachelor's Thesis & Maturity Test",
+      "credits": 15,
+      "category": "Bachelor's Thesis",
+      "specializations": [
+        "1. The whole curriculum of Information Technology",
+        "Software Engineering: Mobile Development",
+        "Smart IoT Systems: Embedded IoT Devices",
+        "Software Engineering: Machine Learning"
+      ],
+      "objectives": "Student independently plans, executes, and reports an applied research or development project in their field of specialization.",
+      "content": [
+        "Thesis topic proposal",
+        "Research and implementation",
+        "Final thesis publication on Theseus and maturity test"
+      ],
+      "prerequisites": "180 ECTS completed",
+      "additional_info": "Supervised individually.",
+      "realizations": [
+        {
+          "code": "TX00TH01-3001",
+          "name": "Bachelor's Thesis & Maturity Test",
+          "teaching_language": "English",
+          "enrollment": "01.12.2026 08.00 - 31.12.2027 23.59",
+          "timing": "01.01.2027 - 31.12.2027"
+        }
+      ]
+    }
+  ]
+}
